@@ -8,7 +8,7 @@ How Modern Hawaiian assigns source languages to levels and domains, the way 2026
 
 | Level or domain | Governing source language(s) | Basis (evidence) | Status |
 |---|---|---|---|
-| Grammatical frame (word order, tense and aspect, particles) | *to be decided* | Q-5 Grammatical frame | open |
+| Grammatical frame (word order, tense and aspect, particles) | English and Japanese first, then compounded upon by Tagalog, Ilocano, Spanish (Mexican) and Korean; which features each supplies is *to be decided* (RQ-D1) | Q-5 Grammatical frame; D-28 Grammatical frame: English and Japanese, then the other Hawaiian-stage sources | principle accepted 2026-12-02; features open |
 | Common core vocabulary | *to be decided* | | open |
 | Higher or formal register | *to be decided* | | open |
 | Technical and scientific | *to be decided* | | open |
